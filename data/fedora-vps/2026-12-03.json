@@ -1,28 +1,28 @@
 {
   "ccusageVersion": "20.1.2",
-  "collectedAt": "2026-12-03T13:39:27Z",
+  "collectedAt": "2026-12-03T19:39:24Z",
   "date": "2026-12-03",
   "host": "fedora-vps",
   "sources": {
     "antigravity": {
       "cacheCreation": 0,
-      "cacheRead": 74459032,
-      "costUSD": 21.435299,
-      "input": 1714208,
+      "cacheRead": 78420696,
+      "costUSD": 23.100917,
+      "input": 2031996,
       "models": {
         "gemini-4-neon": {
           "cacheCreation": 0,
-          "cacheRead": 74459032,
-          "costUSD": 21.435299,
-          "input": 1714208,
-          "output": 205291,
-          "total": 76378531
+          "cacheRead": 78420696,
+          "costUSD": 23.100917,
+          "input": 2031996,
+          "output": 210468,
+          "total": 80663160
         }
       },
-      "output": 205291,
-      "total": 76514828
+      "output": 210468,
+      "total": 80802147
     }
   },
-  "status": "partial",
+  "status": "final",
   "timezone": "Asia/Shanghai"
 }
