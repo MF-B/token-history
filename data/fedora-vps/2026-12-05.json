@@ -1,0 +1,28 @@
+{
+  "ccusageVersion": "20.1.2",
+  "collectedAt": "2026-12-04T19:39:30Z",
+  "date": "2026-12-05",
+  "host": "fedora-vps",
+  "sources": {
+    "antigravity": {
+      "cacheCreation": 0,
+      "cacheRead": 2283894,
+      "costUSD": 1.172672,
+      "input": 124916,
+      "models": {
+        "gemini-4-neon": {
+          "cacheCreation": 0,
+          "cacheRead": 2283894,
+          "costUSD": 1.172672,
+          "input": 124916,
+          "output": 22102,
+          "total": 2430912
+        }
+      },
+      "output": 22102,
+      "total": 2439166
+    }
+  },
+  "status": "partial",
+  "timezone": "Asia/Shanghai"
+}
