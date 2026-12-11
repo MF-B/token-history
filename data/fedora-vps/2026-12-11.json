@@ -1,0 +1,68 @@
+{
+  "ccusageVersion": "20.1.3",
+  "collectedAt": "2026-12-11T07:23:37Z",
+  "date": "2026-12-11",
+  "host": "fedora-vps",
+  "sources": {
+    "antigravity": {
+      "cacheCreation": 0,
+      "cacheRead": 24553825,
+      "costUSD": 15.712787,
+      "input": 5229481,
+      "models": {
+        "claude-opus-5-5": {
+          "cacheCreation": 0,
+          "cacheRead": 26079,
+          "costUSD": 0.135424,
+          "input": 32492,
+          "output": 12,
+          "total": 58583
+        },
+        "claude-opus-5-5-low": {
+          "cacheCreation": 0,
+          "cacheRead": 8693,
+          "costUSD": 0.045147,
+          "input": 10832,
+          "output": 4,
+          "total": 19529
+        },
+        "claude-sonnet-5-5-high": {
+          "cacheCreation": 0,
+          "cacheRead": 8693,
+          "costUSD": 0.022573,
+          "input": 10832,
+          "output": 4,
+          "total": 19529
+        },
+        "gemini-4-carbon": {
+          "cacheCreation": 0,
+          "cacheRead": 0,
+          "costUSD": 0.051684,
+          "input": 12806,
+          "output": 2,
+          "total": 12808
+        },
+        "gemini-4-hydrogen": {
+          "cacheCreation": 0,
+          "cacheRead": 19959775,
+          "costUSD": 9.353907,
+          "input": 3933119,
+          "output": 182369,
+          "total": 24075263
+        },
+        "gemini-4-neon": {
+          "cacheCreation": 0,
+          "cacheRead": 4550585,
+          "costUSD": 6.104053,
+          "input": 1229400,
+          "output": 56793,
+          "total": 5836778
+        }
+      },
+      "output": 239184,
+      "total": 30159866
+    }
+  },
+  "status": "partial",
+  "timezone": "Asia/Shanghai"
+}
