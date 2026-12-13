@@ -1,13 +1,13 @@
 {
   "ccusageVersion": "20.1.3",
-  "collectedAt": "2026-12-13T07:23:44Z",
+  "collectedAt": "2026-12-13T13:23:47Z",
   "date": "2026-12-11",
   "host": "fedora-vps",
   "sources": {
     "antigravity": {
       "cacheCreation": 0,
       "cacheRead": 86193843,
-      "costUSD": 34.110291,
+      "costUSD": 32.611361,
       "input": 13848994,
       "models": {
         "claude-opus-5-5": {
@@ -44,19 +44,19 @@
         },
         "gemini-4-hydrogen": {
           "cacheCreation": 0,
-          "cacheRead": 55083523,
-          "costUSD": 19.955738,
-          "input": 8300569,
-          "output": 298686,
-          "total": 63682778
+          "cacheRead": 56287494,
+          "costUSD": 21.454668,
+          "input": 8959512,
+          "output": 353640,
+          "total": 65600646
         },
         "gemini-4-neon": {
           "cacheCreation": 0,
-          "cacheRead": 9560317,
-          "costUSD": 13.990023,
-          "input": 2944445,
-          "output": 146801,
-          "total": 12651563
+          "cacheRead": 8356346,
+          "costUSD": 10.992163,
+          "input": 2285502,
+          "output": 91847,
+          "total": 10733695
         },
         "gemini-flash-worker-agy": {
           "cacheCreation": 0,

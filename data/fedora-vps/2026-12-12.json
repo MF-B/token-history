@@ -1,19 +1,19 @@
 {
   "ccusageVersion": "20.1.3",
-  "collectedAt": "2026-12-13T07:23:44Z",
+  "collectedAt": "2026-12-13T13:23:47Z",
   "date": "2026-12-12",
   "host": "fedora-vps",
   "sources": {
     "antigravity": {
       "cacheCreation": 0,
       "cacheRead": 12724134,
-      "costUSD": 0.181002,
+      "costUSD": 0.090501,
       "input": 3545800,
       "models": {
-        "gemini-4-neon": {
+        "gemini-4-hydrogen": {
           "cacheCreation": 0,
           "cacheRead": 511341,
-          "costUSD": 0.181002,
+          "costUSD": 0.090501,
           "input": 2832,
           "output": 6192,
           "total": 520365
