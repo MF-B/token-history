@@ -1,0 +1,55 @@
+{
+  "ccusageVersion": "20.1.4",
+  "collectedAt": "2026-12-22T08:57:25Z",
+  "date": "2026-12-22",
+  "host": "fedora-vps",
+  "sources": {
+    "antigravity": {
+      "cacheCreation": 0,
+      "cacheRead": 42110052,
+      "costUSD": 23.323126,
+      "input": 5454831,
+      "models": {
+        "gemini-4-helium": {
+          "cacheCreation": 0,
+          "cacheRead": 17499533,
+          "costUSD": 6.228175,
+          "input": 2663400,
+          "output": 102796,
+          "total": 20265729
+        },
+        "gemini-4-neon": {
+          "cacheCreation": 0,
+          "cacheRead": 24610519,
+          "costUSD": 17.094951,
+          "input": 2791431,
+          "output": 141169,
+          "total": 27543119
+        }
+      },
+      "output": 243965,
+      "total": 48022903
+    },
+    "codex": {
+      "cacheCreation": 0,
+      "cacheRead": 59281057,
+      "costUSD": 43.661895,
+      "input": 1563054,
+      "models": {
+        "gpt-6.3-astra": {
+          "cacheCreation": 0,
+          "cacheRead": 59281057,
+          "input": 1563054,
+          "output": 186126,
+          "reasoningOutput": 17252,
+          "total": 61030237
+        }
+      },
+      "output": 186126,
+      "reasoningOutput": 17252,
+      "total": 61030237
+    }
+  },
+  "status": "partial",
+  "timezone": "Asia/Shanghai"
+}
