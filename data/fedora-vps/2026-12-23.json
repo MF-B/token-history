@@ -1,6 +1,6 @@
 {
   "ccusageVersion": "20.1.4",
-  "collectedAt": "2026-12-23T14:57:45Z",
+  "collectedAt": "2026-12-23T20:57:31Z",
   "date": "2026-12-23",
   "host": "fedora-vps",
   "sources": {
@@ -50,6 +50,6 @@
       "total": 87878552
     }
   },
-  "status": "partial",
+  "status": "final",
   "timezone": "Asia/Shanghai"
 }
