@@ -1,30 +1,30 @@
 {
   "ccusageVersion": "20.1.4",
-  "collectedAt": "2026-12-24T08:57:33Z",
+  "collectedAt": "2026-12-24T14:57:42Z",
   "date": "2026-12-24",
   "host": "fedora-vps",
   "sources": {
     "antigravity": {
       "cacheCreation": 0,
-      "cacheRead": 142142324,
-      "costUSD": 46.122865,
-      "input": 11525216,
+      "cacheRead": 150715033,
+      "costUSD": 50.281761,
+      "input": 12147155,
       "models": {
         "gemini-4-helium": {
           "cacheCreation": 0,
-          "cacheRead": 105492458,
-          "costUSD": 24.343929,
-          "input": 7843213,
-          "output": 526820,
-          "total": 113862491
+          "cacheRead": 111346829,
+          "costUSD": 23.744381,
+          "input": 7362616,
+          "output": 482307,
+          "total": 119191752
         },
         "gemini-4-neon": {
           "cacheCreation": 0,
-          "cacheRead": 36190808,
-          "costUSD": 21.778936,
-          "input": 3447330,
-          "output": 214240,
-          "total": 39852378
+          "cacheRead": 38909146,
+          "costUSD": 26.53738,
+          "input": 4549866,
+          "output": 277920,
+          "total": 43736932
         },
         "gemini-pro-orchestrator-neon": {
           "cacheCreation": 0,
@@ -35,8 +35,8 @@
           "total": 694571
         }
       },
-      "output": 741900,
-      "total": 154691416
+      "output": 761067,
+      "total": 163913239
     }
   },
   "status": "partial",
