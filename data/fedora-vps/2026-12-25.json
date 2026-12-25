@@ -1,34 +1,69 @@
 {
   "ccusageVersion": "20.1.4",
-  "collectedAt": "2026-12-25T02:57:38Z",
+  "collectedAt": "2026-12-25T08:57:46Z",
   "date": "2026-12-25",
   "host": "fedora-vps",
   "sources": {
     "antigravity": {
       "cacheCreation": 0,
-      "cacheRead": 18898577,
-      "costUSD": 10.199084,
-      "input": 2519281,
+      "cacheRead": 119855182,
+      "costUSD": 53.603001,
+      "input": 12462056,
       "models": {
         "gemini-4-helium": {
           "cacheCreation": 0,
-          "cacheRead": 12298534,
-          "costUSD": 4.009651,
-          "input": 1399709,
-          "output": 109372,
-          "total": 13807615
+          "cacheRead": 65195735,
+          "costUSD": 19.165645,
+          "input": 5954200,
+          "output": 613622,
+          "total": 71763557
         },
         "gemini-4-neon": {
           "cacheCreation": 0,
-          "cacheRead": 6600043,
-          "costUSD": 6.189432,
-          "input": 1119572,
-          "output": 60383,
-          "total": 7779998
+          "cacheRead": 51210571,
+          "costUSD": 34.437356,
+          "input": 5672335,
+          "output": 337258,
+          "total": 57220164
+        },
+        "gemini-flash-worker-agy": {
+          "cacheCreation": 0,
+          "cacheRead": 1644396,
+          "costUSD": 0.0,
+          "input": 298280,
+          "output": 22923,
+          "total": 1965599
+        },
+        "gemini-pro-orchestrator-neon": {
+          "cacheCreation": 0,
+          "cacheRead": 1804480,
+          "costUSD": 0.0,
+          "input": 537241,
+          "output": 12997,
+          "total": 2354718
         }
       },
-      "output": 169755,
-      "total": 21672265
+      "output": 986800,
+      "total": 133725224
+    },
+    "codex": {
+      "cacheCreation": 0,
+      "cacheRead": 2166846,
+      "costUSD": 2.90165,
+      "input": 244289,
+      "models": {
+        "gpt-6.3-astra": {
+          "cacheCreation": 0,
+          "cacheRead": 2166846,
+          "input": 244289,
+          "output": 2015,
+          "reasoningOutput": 173,
+          "total": 2413150
+        }
+      },
+      "output": 2015,
+      "reasoningOutput": 173,
+      "total": 2413150
     }
   },
   "status": "partial",
