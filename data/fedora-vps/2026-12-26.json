@@ -1,0 +1,52 @@
+{
+  "ccusageVersion": "20.1.4",
+  "collectedAt": "2026-12-25T20:57:36Z",
+  "date": "2026-12-26",
+  "host": "fedora-vps",
+  "sources": {
+    "antigravity": {
+      "cacheCreation": 0,
+      "cacheRead": 105443834,
+      "costUSD": 0.408654,
+      "input": 4166402,
+      "models": {
+        "gemini-4-helium": {
+          "cacheCreation": 0,
+          "cacheRead": 98052,
+          "costUSD": 0.141259,
+          "input": 77845,
+          "output": 2038,
+          "total": 177935
+        },
+        "gemini-4-neon": {
+          "cacheCreation": 0,
+          "cacheRead": 102617,
+          "costUSD": 0.267396,
+          "input": 61821,
+          "output": 3331,
+          "total": 167769
+        },
+        "gemini-flash-worker-agy": {
+          "cacheCreation": 0,
+          "cacheRead": 71776459,
+          "costUSD": 0.0,
+          "input": 2784551,
+          "output": 168945,
+          "total": 74729955
+        },
+        "gemini-pro-orchestrator-neon": {
+          "cacheCreation": 0,
+          "cacheRead": 33466706,
+          "costUSD": 0.0,
+          "input": 1242185,
+          "output": 100826,
+          "total": 34809717
+        }
+      },
+      "output": 275140,
+      "total": 109994117
+    }
+  },
+  "status": "partial",
+  "timezone": "Asia/Shanghai"
+}
