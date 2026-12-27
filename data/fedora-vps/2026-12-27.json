@@ -1,52 +1,52 @@
 {
   "ccusageVersion": "20.1.4",
-  "collectedAt": "2026-12-27T14:58:07Z",
+  "collectedAt": "2026-12-27T20:58:09Z",
   "date": "2026-12-27",
   "host": "fedora-vps",
   "sources": {
     "antigravity": {
       "cacheCreation": 0,
-      "cacheRead": 170474904,
-      "costUSD": 2.29577,
-      "input": 13744804,
+      "cacheRead": 173064249,
+      "costUSD": 3.284059,
+      "input": 15235677,
       "models": {
         "gemini-4-helium": {
           "cacheCreation": 0,
-          "cacheRead": 3368834,
-          "costUSD": 1.313361,
-          "input": 479272,
-          "output": 38350,
-          "total": 3886456
+          "cacheRead": 4252070,
+          "costUSD": 1.786438,
+          "input": 615535,
+          "output": 63576,
+          "total": 4931181
         },
         "gemini-4-neon": {
           "cacheCreation": 0,
-          "cacheRead": 500117,
-          "costUSD": 0.98241,
-          "input": 152254,
-          "output": 14695,
-          "total": 667066
+          "cacheRead": 716559,
+          "costUSD": 1.497621,
+          "input": 224404,
+          "output": 24139,
+          "total": 965102
         },
         "gemini-flash-worker-agy": {
           "cacheCreation": 0,
-          "cacheRead": 130831669,
+          "cacheRead": 131659786,
           "costUSD": 0.0,
-          "input": 6085277,
-          "output": 509810,
-          "total": 137426756
+          "input": 6502819,
+          "output": 516992,
+          "total": 138679597
         },
         "gemini-pro-orchestrator-neon": {
           "cacheCreation": 0,
-          "cacheRead": 35774284,
+          "cacheRead": 36435834,
           "costUSD": 0.0,
-          "input": 7028001,
-          "output": 189266,
-          "total": 42991551
+          "input": 7892919,
+          "output": 195061,
+          "total": 44523814
         }
       },
-      "output": 752121,
-      "total": 185267093
+      "output": 799768,
+      "total": 189417393
     }
   },
-  "status": "partial",
+  "status": "final",
   "timezone": "Asia/Shanghai"
 }
