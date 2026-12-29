@@ -1,14 +1,14 @@
 {
-  "ccusageVersion": "20.1.6",
-  "collectedAt": "2026-12-29T08:57:56Z",
+  "ccusageVersion": "20.1.7",
+  "collectedAt": "2026-12-29T14:58:01Z",
   "date": "2026-12-29",
   "host": "fedora-vps",
   "sources": {
     "antigravity": {
       "cacheCreation": 0,
-      "cacheRead": 90046068,
-      "costUSD": 35.310828,
-      "input": 12705035,
+      "cacheRead": 140947540,
+      "costUSD": 87.138448,
+      "input": 17722250,
       "models": {
         "gemini-4-carbon": {
           "cacheCreation": 0,
@@ -20,47 +20,47 @@
         },
         "gemini-4-helium": {
           "cacheCreation": 0,
-          "cacheRead": 13149482,
-          "costUSD": 8.912027,
-          "input": 2456792,
-          "output": 190038,
-          "total": 15796312
+          "cacheRead": 19216408,
+          "costUSD": 10.910498,
+          "input": 3102925,
+          "output": 242491,
+          "total": 22561824
         },
         "gemini-4-hydrogen": {
           "cacheCreation": 0,
           "cacheRead": 1023035,
-          "costUSD": 3.941179,
-          "input": 514386,
-          "output": 35160,
-          "total": 1572581
+          "costUSD": 4.138921,
+          "input": 562064,
+          "output": 37561,
+          "total": 1622660
         },
         "gemini-4-neon": {
           "cacheCreation": 0,
-          "cacheRead": 21000971,
-          "costUSD": 21.978671,
-          "input": 2305030,
-          "output": 157100,
-          "total": 23463101
+          "cacheRead": 25742763,
+          "costUSD": 25.009095,
+          "input": 2784302,
+          "output": 176262,
+          "total": 28703327
         },
         "gemini-flash-worker-agy": {
           "cacheCreation": 0,
-          "cacheRead": 31888722,
-          "costUSD": 0.0,
-          "input": 2566053,
-          "output": 92630,
-          "total": 34547405
+          "cacheRead": 55221611,
+          "costUSD": 11.192617,
+          "input": 3596179,
+          "output": 165917,
+          "total": 58983707
         },
         "gemini-pro-orchestrator-neon": {
           "cacheCreation": 0,
-          "cacheRead": 22983858,
-          "costUSD": 0.0,
-          "input": 4846501,
-          "output": 130188,
-          "total": 27960547
+          "cacheRead": 39743723,
+          "costUSD": 35.408364,
+          "input": 7660507,
+          "output": 190681,
+          "total": 47594911
         }
       },
-      "output": 605116,
-      "total": 104971800
+      "output": 812912,
+      "total": 161266581
     }
   },
   "status": "partial",
