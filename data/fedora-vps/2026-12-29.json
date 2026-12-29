@@ -1,42 +1,66 @@
 {
-  "ccusageVersion": "20.1.5",
-  "collectedAt": "2026-12-29T02:57:55Z",
+  "ccusageVersion": "20.1.6",
+  "collectedAt": "2026-12-29T08:57:56Z",
   "date": "2026-12-29",
   "host": "fedora-vps",
   "sources": {
     "antigravity": {
       "cacheCreation": 0,
-      "cacheRead": 33547401,
-      "costUSD": 0.959903,
-      "input": 3821590,
+      "cacheRead": 90046068,
+      "costUSD": 35.310828,
+      "input": 12705035,
       "models": {
+        "gemini-4-carbon": {
+          "cacheCreation": 0,
+          "cacheRead": 0,
+          "costUSD": 0.478952,
+          "input": 16273,
+          "output": 0,
+          "total": 16273
+        },
+        "gemini-4-helium": {
+          "cacheCreation": 0,
+          "cacheRead": 13149482,
+          "costUSD": 8.912027,
+          "input": 2456792,
+          "output": 190038,
+          "total": 15796312
+        },
+        "gemini-4-hydrogen": {
+          "cacheCreation": 0,
+          "cacheRead": 1023035,
+          "costUSD": 3.941179,
+          "input": 514386,
+          "output": 35160,
+          "total": 1572581
+        },
         "gemini-4-neon": {
           "cacheCreation": 0,
-          "cacheRead": 2199276,
-          "costUSD": 0.959903,
-          "input": 142919,
-          "output": 5339,
-          "total": 2347534
+          "cacheRead": 21000971,
+          "costUSD": 21.978671,
+          "input": 2305030,
+          "output": 157100,
+          "total": 23463101
         },
         "gemini-flash-worker-agy": {
           "cacheCreation": 0,
-          "cacheRead": 16078773,
+          "cacheRead": 31888722,
           "costUSD": 0.0,
-          "input": 1113338,
-          "output": 59907,
-          "total": 17252018
+          "input": 2566053,
+          "output": 92630,
+          "total": 34547405
         },
         "gemini-pro-orchestrator-neon": {
           "cacheCreation": 0,
-          "cacheRead": 15269352,
+          "cacheRead": 22983858,
           "costUSD": 0.0,
-          "input": 2565333,
-          "output": 84212,
-          "total": 17918897
+          "input": 4846501,
+          "output": 130188,
+          "total": 27960547
         }
       },
-      "output": 149458,
-      "total": 37670688
+      "output": 605116,
+      "total": 104971800
     }
   },
   "status": "partial",
