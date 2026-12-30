@@ -1,0 +1,36 @@
+{
+  "ccusageVersion": "20.1.7",
+  "collectedAt": "2026-12-30T20:57:56Z",
+  "date": "2026-12-31",
+  "host": "fedora-vps",
+  "sources": {
+    "antigravity": {
+      "cacheCreation": 0,
+      "cacheRead": 58048595,
+      "costUSD": 24.292798,
+      "input": 6972307,
+      "models": {
+        "gemini-flash-worker-agy": {
+          "cacheCreation": 0,
+          "cacheRead": 40237601,
+          "costUSD": 10.750373,
+          "input": 4197985,
+          "output": 167618,
+          "total": 44603204
+        },
+        "gemini-pro-orchestrator-neon": {
+          "cacheCreation": 0,
+          "cacheRead": 17810994,
+          "costUSD": 13.542425,
+          "input": 2774322,
+          "output": 80545,
+          "total": 20665861
+        }
+      },
+      "output": 248163,
+      "total": 65382166
+    }
+  },
+  "status": "partial",
+  "timezone": "Asia/Shanghai"
+}
